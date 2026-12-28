@@ -127,3 +127,14 @@ This project provides practical knowledge of Arduino programming, sensor interfa
 **Programming Platform:** Arduino IDE
 
 **Repository:** Battery-Protection-System
+
+## 📊 Project Diagrams
+
+### 1. System Block Diagram
+![Block Diagram](block-diagram.png)
+
+### 2. Circuit Diagram
+![Circuit Diagram](circuit-diagram.png)
+
+### 3. Hardware Prototype
+![Hardware Prototype](hardware-prototype.png)
