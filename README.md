@@ -131,10 +131,10 @@ This project provides practical knowledge of Arduino programming, sensor interfa
 ## 📊 Project Diagrams
 
 ### 1. System Block Diagram
-![Block Diagram](block-diagram.png)
+![Block Diagram](block-diagram-clear.png)
 
 ### 2. Circuit Diagram
-![Circuit Diagram](circuit-diagram.png)
+![Circuit Diagram](circuit-diagram-clear.png)
 
 ### 3. Hardware Prototype
-![Hardware Prototype](hardware-prototype.png)
+![Hardware Prototype](hardware-prototype-clear.png)
